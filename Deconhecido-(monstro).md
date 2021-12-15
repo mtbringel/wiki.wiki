@@ -1,0 +1,1 @@
+é um monstro que assume ua forma de sombra indefinida, por ser relevantemente mai spoderoso do que o jogador. Ele usa poderes de matérias, porém só é possível atingí-lo fazendo testes de elementos e áreas de conhecimento diferentes para ter acertos a partir de tentativa e erro.
